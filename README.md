@@ -43,7 +43,7 @@ python3 -m http.server 8000
 
 ## WhatsApp
 
-Todos los botones apuntan a `https://wa.me/56951669004` con el mensaje:
+Todos los botones apuntan a `https://wa.me/56958569047` con el mensaje:
 "Hola Pretty Woman, quiero agendar una evaluación para masajes reductivos".
 El enlace de "Otros servicios" usa el mismo número con un mensaje distinto.
 

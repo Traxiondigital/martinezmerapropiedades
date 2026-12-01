@@ -19,6 +19,10 @@ Nada de esto se inventó en la web: donde falta el dato, la página dice "pendie
 - [ ] Validar las descripciones de cada técnica (redactadas como borrador, con lenguaje prudente).
 - [ ] Validar el aviso de contraindicaciones (embarazo u otras condiciones de salud).
 
+## WhatsApp
+- [x] Número de la web cambiado a +56 9 5856 9047.
+- [ ] Actualizar los flyers y el botón de WhatsApp de Instagram, que todavía muestran +56 9 5166 9004.
+
 ## Fotos
 - [ ] Foto principal del estudio o de una sesión (inicio).
 - [ ] Foto de la faja.

@@ -39,7 +39,7 @@ La web lleva a WhatsApp, y así se puede medir cuántas personas llegan desde In
 En Configuración → Tipo de cuenta, pasar a **cuenta de empresa** (si aún no lo es):
 
 - Categoría: **Centro de estética** (o "Salón de belleza").
-- Botones de contacto: **WhatsApp** (+56 9 5166 9004) y correo `sp.prettywoman@gmail.com`.
+- Botones de contacto: **WhatsApp** (+56 9 5856 9047) y correo `sp.prettywoman@gmail.com`.
 - Dirección: mostrar solo la comuna (Pudahuel), igual que la web.
 
 ## 5. Destacados
