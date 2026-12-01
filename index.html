@@ -19,8 +19,8 @@
       property="og:description"
       content="Cavitación, radiofrecuencia y lipoláser, para mujeres y hombres. Agenda tu evaluación por WhatsApp."
     />
-    <meta property="og:url" content="https://prettywoman-rosy.vercel.app/" />
-    <meta property="og:image" content="https://prettywoman-rosy.vercel.app/assets/img/og-image.png" />
+    <meta property="og:url" content="https://prettywoman-studio.vercel.app/" />
+    <meta property="og:image" content="https://prettywoman-studio.vercel.app/assets/img/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -156,9 +156,6 @@
       </defs>
     </svg>
 
-    <!-- VERSIÓN PRELIMINAR: quitar este aviso antes de pasar a producción -->
-    <div class="preview-banner">Versión preliminar para revisión. Textos, fotos y datos por validar.</div>
-
     <header class="header" id="top">
       <div class="container header__inner">
         <a href="#top" class="logo" aria-label="Pretty Woman Estudio, ir al inicio">
@@ -225,10 +222,9 @@
 
           <div class="hero__visual reveal">
             <div class="arch">
-              <!-- FOTO PENDIENTE: reemplazar por una foto real del estudio o de una sesión (assets/img/hero.webp) -->
-              <div class="placeholder">
-                <svg class="icon" aria-hidden="true"><use href="#i-image" /></svg>
-                Foto del estudio (pendiente)
+              <!-- Cuando haya foto del estudio: reemplazar el monograma por <img src="/assets/img/hero.webp" alt="..."> -->
+              <div class="monogram" aria-hidden="true">
+                <span class="monogram__letters">PW</span>
               </div>
             </div>
             <span class="chip chip--1"><svg class="icon" aria-hidden="true"><use href="#i-waves" /></svg>Cavitación</span>
@@ -425,10 +421,11 @@
       <section class="section" id="faja" aria-labelledby="faja-title">
         <div class="container faja">
           <div class="faja__visual reveal">
-            <!-- FOTO PENDIENTE: faja del estudio (assets/img/faja.webp) -->
-            <div class="placeholder">
-              <svg class="icon" aria-hidden="true"><use href="#i-image" /></svg>
-              Foto de la faja (pendiente)
+            <!-- Cuando haya foto de la faja: reemplazar este bloque por <img src="/assets/img/faja.webp" alt="..."> -->
+            <div class="monogram monogram--faja" aria-hidden="true">
+              <svg class="monogram__icon"><use href="#i-target" /></svg>
+              <span class="monogram__script">Masaje + tecnología + faja</span>
+              <span class="monogram__tag">Un proceso completo</span>
             </div>
           </div>
           <div class="reveal">
@@ -493,8 +490,8 @@
         </div>
       </section>
 
-      <!-- 7. Resultados: publicar solo con fotos reales y autorización escrita de cada clienta -->
-      <section class="section" id="resultados" aria-labelledby="resultados-title">
+      <!-- 7. Resultados: OCULTA hasta tener fotos reales con autorización escrita de cada clienta. Para mostrarla, quitar el atributo hidden. -->
+      <section class="section" id="resultados" hidden aria-labelledby="resultados-title">
         <div class="container">
           <div class="section-head reveal">
             <span class="eyebrow">Resultados</span>

@@ -60,7 +60,7 @@ Si un campo queda vacío, esa herramienta no se carga.
 
 ## Publicación
 
-Vercel, proyecto `prettywoman` (prettywoman-rosy.vercel.app). Cada push a `main` publica en producción; otras ramas generan una vista previa.
+Vercel, proyecto `prettywoman` (prettywoman-studio.vercel.app). Cada push a `main` publica en producción; otras ramas generan una vista previa.
 
 ## Antes de producción
 

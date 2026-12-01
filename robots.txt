@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prettywoman-rosy.vercel.app/sitemap.xml
+Sitemap: https://prettywoman-studio.vercel.app/sitemap.xml

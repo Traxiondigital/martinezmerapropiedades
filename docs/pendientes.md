@@ -32,5 +32,6 @@ Nada de esto se inventó en la web: donde falta el dato, la página dice "pendie
 - [ ] Revisar si corresponde un aviso de privacidad/cookies al activar la medición (en Chile entra en vigencia la nueva ley de datos personales, Ley 21.719).
 
 ## Antes de producción
-- [ ] Quitar el aviso de "versión preliminar".
+- [x] Quitar el aviso de "versión preliminar" (hecho).
+- [ ] Al tener fotos: reemplazar los monogramas del inicio y de la faja, y mostrar la sección de resultados (hoy oculta con `hidden`).
 - [ ] Probar todos los botones de WhatsApp desde un celular.
