@@ -3,11 +3,13 @@
 Nada de esto se inventó en la web: donde falta el dato, la página dice "pendiente" o deriva a WhatsApp.
 
 ## Datos del negocio
-- [ ] Handle exacto de Instagram (la web usa `prettywoman_estudio`; el flyer muestra otra variante).
+- [x] Handle de Instagram confirmado: `prettywoman_estudio`.
+- [ ] Corregir el flyer que dice `@PRETTY__WOMAN`.
+- [ ] Definir marca única: "Pretty Woman Estudio" o "Pretty Woman sp" (el logo actual dice "sp").
 - [ ] Horario de atención (la web solo dice "lunes a sábado").
 - [ ] Años de experiencia o formación de Sandra (para la sección de autoridad).
 - [ ] Logo en alta calidad (hoy el logo es tipográfico).
-- [ ] Dominio propio.
+- [ ] Dominio propio. Disponibles al 01-12-2026: `prettywomanestudio.cl` (recomendado), `prettywomanestudio.com`, `prettywomansp.cl`, `prettywomansp.com`, `prettywomanpudahuel.cl`. Ocupado: `prettywoman.cl`.
 
 ## Masajes reductivos
 - [ ] Precios o "desde $" y promociones vigentes (hoy: "consulta valores por WhatsApp").
