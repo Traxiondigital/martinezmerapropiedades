@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prettywoman-estudio.vercel.app/sitemap.xml

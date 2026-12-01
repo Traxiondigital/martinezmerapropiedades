@@ -1,0 +1,34 @@
+# Pendientes por confirmar con Sandra
+
+Nada de esto se inventó en la web: donde falta el dato, la página dice "pendiente" o deriva a WhatsApp.
+
+## Datos del negocio
+- [ ] Handle exacto de Instagram (la web usa `prettywoman_estudio`; el flyer muestra otra variante).
+- [ ] Horario de atención (la web solo dice "lunes a sábado").
+- [ ] Años de experiencia o formación de Sandra (para la sección de autoridad).
+- [ ] Logo en alta calidad (hoy el logo es tipográfico).
+- [ ] Dominio propio.
+
+## Masajes reductivos
+- [ ] Precios o "desde $" y promociones vigentes (hoy: "consulta valores por WhatsApp").
+- [ ] Cantidad típica de sesiones y frecuencia.
+- [ ] Duración de cada sesión.
+- [ ] Texto exacto sobre la faja: para qué sirve, qué tipo usar, cuántas horas al día y por cuánto tiempo.
+- [ ] Validar las descripciones de cada técnica (redactadas como borrador, con lenguaje prudente).
+- [ ] Validar el aviso de contraindicaciones (embarazo u otras condiciones de salud).
+
+## Fotos
+- [ ] Foto principal del estudio o de una sesión (inicio).
+- [ ] Foto de la faja.
+- [ ] Fotos de las máquinas (opcional, para la sección de tratamientos).
+- [ ] Fotos de antes y después **con autorización escrita de cada clienta**. Sin fotos, la sección de resultados se quita antes de publicar.
+- [ ] Fotos de uñas, pestañas y alisado propias (sin marca de agua de terceros).
+
+## Medición
+- [ ] ID de Google Analytics 4.
+- [ ] ID del Pixel de Meta.
+- [ ] Revisar si corresponde un aviso de privacidad/cookies al activar la medición (en Chile entra en vigencia la nueva ley de datos personales, Ley 21.719).
+
+## Antes de producción
+- [ ] Quitar el aviso de "versión preliminar".
+- [ ] Probar todos los botones de WhatsApp desde un celular.
