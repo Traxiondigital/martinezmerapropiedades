@@ -31,7 +31,7 @@ Cavitación · Radiofrecuencia · Lipoláser
 
 ## 3. Enlace
 
-Hoy no hay enlace. Agregar la web (por ahora `https://prettywoman-studio.vercel.app`, luego el dominio propio).
+Hoy no hay enlace. Agregar la web (por ahora `https://prettywoman-estudio.vercel.app`, luego el dominio propio).
 La web lleva a WhatsApp, y así se puede medir cuántas personas llegan desde Instagram.
 
 ## 4. Cuenta profesional
